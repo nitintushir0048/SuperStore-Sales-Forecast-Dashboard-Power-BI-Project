@@ -1,0 +1,23 @@
+To Contribute to the success of a business by 
+utilizing data analysis techniques, specifically focusing
+on time series analysis, to provide valuable insights & 
+accurate sales forecasting.
+
+Description :-
+
+The Objective can be broken down into the following detailed components :-
+
+1. Dashboard Creation: Identify the KPIs, design an intuitive & visually
+appealing dashboard, add interactive visualizations & filtering capabilities to
+allow users to explore the data at various levels of granularity.
+
+2. Data Analysis: Provide valuable insights to business entities regarding the 
+effectiveness of their sales strategies through visualization & charts.
+
+3. Sales Forecasting: Leverage historic data & apply time series analysis to 
+generate sales forecasts for next 15 days.
+
+4. Actionable Insights & Recommendations: End goal is to share valuable insights 
+& actionable information that can drive strategic decision-making & support the
+supermarket's goals for growth, efficiency, & customer satisfaction.
+
